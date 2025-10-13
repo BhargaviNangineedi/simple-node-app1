@@ -1,7 +1,7 @@
 env:
   variables:
     AWS_REGION: "us-east-1"  # change to your region
-    IMAGE_REPO_NAME: "my-node-app"  # your ECR repo name
+    IMAGE_REPO_NAME: "my_node_app"  # your ECR repo name
     IMAGE_TAG: "latest"
 
 phases:
